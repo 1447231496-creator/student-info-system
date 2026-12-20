@@ -1,0 +1,26 @@
+# Build output
+target/
+dist/
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs and local runtime files
+*.log
+logs/
+uploads/
+.vite/
+
+# Secrets and local-only configuration
+.env
+.env.*
+!.env.example
+backend/src/main/resources/application-local.yml
+backend/src/main/resources/application-local.properties
+
+# OS
+.DS_Store
+Thumbs.db
