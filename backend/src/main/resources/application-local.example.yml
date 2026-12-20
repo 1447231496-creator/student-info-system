@@ -1,0 +1,7 @@
+# Copy this file to application-local.yml, fill in your local database settings,
+# then start the application with profile "local" (see README).
+# application-local.yml is ignored by Git and must never be committed.
+spring:
+  datasource:
+    username: student_app
+    password: change-me
