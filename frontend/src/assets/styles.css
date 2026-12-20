@@ -1,0 +1,149 @@
+:root {
+  --brand-blue: #2f6fed;
+  --brand-blue-dark: #1f51ba;
+  --brand-navy: #10213f;
+  --page-bg: #f3f6fb;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --line: #e7ecf5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  color: var(--text-main);
+  background: var(--page-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: #cfe0ff;
+  color: #17356d;
+}
+
+/* Element UI theme overrides */
+.el-button--primary {
+  background-color: var(--brand-blue);
+  border-color: var(--brand-blue);
+}
+
+.el-button--primary:focus,
+.el-button--primary:hover {
+  background-color: var(--brand-blue-dark);
+  border-color: var(--brand-blue-dark);
+}
+
+.el-button--primary:active {
+  background-color: #19449f;
+  border-color: #19449f;
+}
+
+.el-button--text {
+  color: var(--brand-blue);
+}
+
+.el-button--text:focus,
+.el-button--text:hover {
+  color: var(--brand-blue-dark);
+}
+
+.el-input__inner,
+.el-textarea__inner {
+  border-radius: 8px;
+}
+
+.el-input__inner:focus,
+.el-textarea__inner:focus,
+.el-select .el-input.is-focus .el-input__inner {
+  border-color: var(--brand-blue);
+}
+
+.el-pagination.is-background .el-pager li:not(.disabled).active {
+  background-color: var(--brand-blue);
+}
+
+.el-pagination.is-background .el-pager li:not(.disabled).active:hover {
+  color: #ffffff;
+}
+
+.el-table th.el-table__cell {
+  background-color: #f7f9fc;
+  color: #475569;
+  font-weight: 600;
+}
+
+.el-table td.el-table__cell,
+.el-table th.el-table__cell.is-leaf {
+  border-bottom-color: #edf1f8;
+}
+
+.el-table::before {
+  height: 0;
+}
+
+.el-table--enable-row-hover .el-table__body tr:hover > td.el-table__cell {
+  background-color: #f7faff;
+}
+
+.el-dialog {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.el-dialog__header {
+  padding: 22px 24px 10px;
+}
+
+.el-dialog__title {
+  color: var(--text-main);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.el-dialog__body {
+  padding: 14px 24px 8px;
+  color: #334155;
+}
+
+.el-dialog__footer {
+  padding: 12px 24px 22px;
+}
+
+.el-dropdown-menu__item:not(.is-disabled):hover {
+  color: var(--brand-blue);
+  background-color: #f0f5ff;
+}
+
+.el-alert--info.is-light {
+  border-radius: 10px;
+}
+
+@media (max-width: 767px) {
+  .el-dialog {
+    width: 92vw !important;
+    margin-top: 8vh !important;
+  }
+}
